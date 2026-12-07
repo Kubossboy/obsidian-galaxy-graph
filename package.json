@@ -1,0 +1,1 @@
+{"name":"obsidian-galaxy-graph","version":"1.0.0","private":true,"scripts":{"build":"esbuild src/main.js --bundle --format=cjs --platform=browser --target=es2020 --external:obsidian --minify --legal-comments=none --outfile=main.js"},"devDependencies":{"esbuild":"0.21.5","three":"0.160.0"}}

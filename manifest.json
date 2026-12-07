@@ -1,0 +1,9 @@
+{
+  "id": "galaxy-graph",
+  "name": "Galaxie poznámek",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "3D graf vaultu jako galaxie: poznámky jsou hvězdy, odkazy vlákna, složky prstence. Klepnutím otevřeš poznámku.",
+  "author": "Kubik",
+  "isDesktopOnly": false
+}
